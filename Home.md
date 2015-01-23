@@ -1,8 +1,6 @@
 # TwoWayOrderedDict
 
-TwoWayOrderedDict it's a custom dictionary in which you can get the **key:value** relationship but  
-you can also get the **value:key** relationship. It also remembers the order in which the items were inserted and  
-supports almost all the features of the build-in [dict](https://docs.python.org/2/library/stdtypes.html#dict).
+TwoWayOrderedDict it's a custom dictionary in which you can get the **key:value** relationship but you can also get the **value:key** relationship. It also remembers the order in which the items were inserted and supports almost all the features of the build-in [dict](https://docs.python.org/2/library/stdtypes.html#dict).
 ***
 _class_ **TwoWayOrderedDict**(_\*\*kwargs_)  
 _class_ **TwoWayOrderedDict**(_iterable, \*\*kwargs_)  

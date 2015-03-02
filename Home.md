@@ -213,7 +213,7 @@ Return a new view of the dictionary which contains ALL the keys.
 Return a new view of the dictionary which contains ALL the values.
 
 **reversed(**TwoWayOrderedDict**)**  
-Return a generator with all the (key, value) pairs in reversed order.
+Return a generator with all the keys in reversed order.
 
 **fromkeys(**_seq[, value]_**)**  
 fromkeys() method does not work the same way as the dict fromkeys() because in the TwoWayOrderedDict

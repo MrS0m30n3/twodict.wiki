@@ -163,7 +163,7 @@ update() accepts either another dictionary object or an iterable of key-value pa
 TwoWayOrderedDict([('a', 10), ('b', 20), ('c', 3)])
 ```
 
-**reversed(**TwoWayOrderedDict**)**  
+**reversed(d)**  
 Return a generator with all the keys in reversed order.
 
 ***
@@ -184,4 +184,4 @@ TwoWayOrderedDict([('c', 1)])
 
 - All the iter\*, view\* methods (Python 2.\*) raise **NotImplementedError** exception. Use the equivalent **items**, **keys**, **values** methods.
 
-- In TwoWayOrderedDict, both the _keys_ **AND** the _values_ must be hashable.
+- In TwoWayOrderedDict, both the _keys_ **AND** the _values_ must be [hashable](https://docs.python.org/2/glossary.html#term-hashable).
